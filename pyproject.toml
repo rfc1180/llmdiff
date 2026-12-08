@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmdiff"
+version = "0.1.0"
+description = "Zero-dependency CLI to compare LLM outputs across models and prompts side-by-side"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "rfc1180", email = "249310609+rfc1180@users.noreply.github.com" },
+]
+keywords = ["llm", "diff", "prompt-engineering", "evaluation", "cli", "openai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+llmdiff = "llmdiff.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rfc1180/llmdiff"
+Repository = "https://github.com/rfc1180/llmdiff"
+Issues = "https://github.com/rfc1180/llmdiff/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
